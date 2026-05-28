@@ -1,0 +1,82 @@
+# ============================================================
+#   Minecraft StatusBot  |  Configuration
+#   Copy this file to config.yml and fill in your values.
+# ============================================================
+
+bot_token: "YOUR_BOT_TOKEN_HERE"
+
+# Public address of your Minecraft server (IP or domain)
+minecraft_server: "play.yourserver.com"
+
+# Direct address of your backend server (IP:port), bypasses proxy
+# If set, the ping field shows the real internal latency (bot -> backend)
+# If empty, the ping field is hidden (proxy ping is misleading)
+backend_server: ""
+
+# true = show proxy ping even without a backend configured (not recommended)
+show_proxy_ping: false
+
+# Text shown in the "Connection IP" field of the embed
+# Can differ from minecraft_server (e.g. a cleaner domain for players)
+# Leave empty to use the same address as minecraft_server
+display_ip: ""
+
+max_players: 20
+
+# ── Discord channel IDs ───────────────────────────────────────
+# Enable Developer Mode: Settings > Advanced > Developer Mode
+# Right-click a channel > Copy ID
+status_channel_id: 0        # TEXT channel where the embed is pinned
+status_message_id: null     # filled in automatically on first run
+
+voice_channel_players: 0    # VOICE channel showing "👥 X players"  (0 = disabled)
+voice_channel_status: 0     # VOICE channel showing "🟢/🔴 status"  (0 = disabled)
+
+# Update interval in seconds (Discord rate-limits voice channel renames to ~2x per 10 min)
+update_interval: 30
+
+# ── Buttons below the embed ──────────────────────────────────
+# Leave url blank ("") to disable a button
+button_play_label: "▶  How to Play"
+button_play_url: ""
+
+button_discord_label: "💬  Discord"
+button_discord_url: ""
+
+button_extra_label: ""
+button_extra_url: ""
+
+# ── Images ───────────────────────────────────────────────────
+thumbnail_url: ""
+banner_url: ""
+
+# ── Online embed ─────────────────────────────────────────────
+online_color: "#57F287"
+online_title: "🟢  YOUR SERVER  ·  ONLINE"
+online_description: |
+  The server is up and running.
+  Connect and start playing!
+
+# ── Offline embed ────────────────────────────────────────────
+offline_color: "#ED4245"
+offline_title: "🔴  YOUR SERVER  ·  OFFLINE"
+offline_description: |
+  The server is currently offline.
+  Check back soon!
+
+# ── Field labels ─────────────────────────────────────────────
+field_players: "👥 Players"
+field_ping: "📡 Ping"
+field_version: "🗺 Version"
+field_ip: "🌐 Connection IP"
+field_who: "⚔ Online now"
+
+# ── Voice channel name formats ───────────────────────────────
+voice_online_players: "👥 {count}/{max} players"
+voice_offline_players: "👥 0 players"
+voice_online_status: "🟢 Server online"
+voice_offline_status: "🔴 Server offline"
+
+# ── Footer ───────────────────────────────────────────────────
+footer_text: "Your Server  ·  Minecraft StatusBot"
+footer_icon_url: ""

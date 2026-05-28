@@ -1,0 +1,7 @@
+# Never commit the real config (contains bot token)
+config.yml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
