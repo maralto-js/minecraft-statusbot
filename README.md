@@ -1,5 +1,8 @@
 # Minecraft StatusBot
 
+[![English](https://img.shields.io/badge/lang-English-2ea44f?style=for-the-badge)](README.md)
+[![Português](https://img.shields.io/badge/lang-Portugu%C3%AAs-6e7681?style=for-the-badge)](README.pt-BR.md)
+
 A self-hosted Discord bot that posts a live-updating status embed for your Minecraft server — fully configurable via slash commands, no code editing required.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
